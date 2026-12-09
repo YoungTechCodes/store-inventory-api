@@ -1,13 +1,21 @@
+
 {
   "name": "store-inventary-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "A RESTful Store Inventory Management API built with Node.js and Express.js",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "inventory",
+    "store"
+  ],
+  "author": "Young Tech",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
